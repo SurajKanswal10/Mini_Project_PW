@@ -1,0 +1,2 @@
+Is Sign Up button disabled? false
+Error Message Captured: Invalid email address
